@@ -1,0 +1,4 @@
+I know, 
+Laravel and 
+Vue.js
+Now need to learn also Numpy & FastAPI.
